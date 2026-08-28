@@ -27,7 +27,7 @@ number_to_word = {
 
 file_path = "Birthdays.txt"
 
-NTFY_TOPIC = "gabgongs_birth_dates_cheatsheet"
+NTFY_TOPIC = "birthdates_chtsht"
 
 EORTOLOGIO_RSS = "https://www.eortologio.net/widget.php"
 
